@@ -17,7 +17,7 @@ export { doSomething, getRadomItems }
 ```
 
 ### Types
-All type exports should be [https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-8.html](type only exports)
+All type exports should be [type only exports](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-8.html)
 
 ```ts
 // instead of 
