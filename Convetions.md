@@ -39,3 +39,18 @@ export { someThing,  aThing, theThing, otherThing }
 // do
 export { aThing, otherThing, someThing, theThing }
 ```
+
+## Enums
+### Using enums as types
+When using enums as types only, use type only imports i.e
+```ts
+// Instead of
+import { MyEnum } from '../somewhere';
+
+function myFunc(a: MyEnum) {}
+
+// do
+import type { MyEnum } from '../somewhere';
+function myFunc(a: MyEnum) {}
+```
+
